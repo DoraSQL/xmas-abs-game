@@ -2,6 +2,33 @@
 
 純前端 H5 搞笑療癒小遊戲。不需要後端、不需要 API 金鑰，**雙擊 `index.html` 就能玩**，手機和電腦都可以。
 
+### 👉 [線上直接玩](https://dorasql.github.io/xmas-abs-game/)
+
+## 遊戲畫面
+
+<p align="center">
+  <img src="docs/screenshots/1-home.jpg" width="240" alt="開場畫面">
+  <img src="docs/screenshots/2-rub.jpg" width="240" alt="嚕腹肌：連擊、愛心雪花粒子、台詞氣泡">
+  <img src="docs/screenshots/3-levelup.jpg" width="240" alt="升級到 Lv.2 外套半開">
+</p>
+<p align="center">
+  <img src="docs/screenshots/4-challenge.jpg" width="240" alt="30 秒狂嚕挑戰">
+  <img src="docs/screenshots/5-result.jpg" width="240" alt="挑戰結果與聖誕稱號">
+  <img src="docs/screenshots/6-card.jpg" width="240" alt="IG 限動戰績分享圖卡">
+</p>
+
+| 開場 | 嚕腹肌 | 升級 |
+|:---:|:---:|:---:|
+| 害羞聖誕帽登場，虛線框就是腹肌區 | 連擊數字、愛心雪花、搞笑台詞 | 心動熱度條滿了就換裝 |
+| **30 秒挑戰** | **結果** | **戰績圖卡** |
+| 倒數 3、2、1 開始比手速 | 依分數給聖誕稱號 | 1080×1920，可下載分享 |
+
+### 4 個階段
+
+![Lv.1 害羞聖誕帽、Lv.2 外套半開、Lv.3 閃耀六塊肌、Lv.4 終極聖誕告白](docs/screenshots/0-stages.jpg)
+
+Lv.1 害羞聖誕帽 → Lv.2 外套半開 → Lv.3 閃耀油光六塊肌 → Lv.4 終極聖誕告白彩蛋
+
 ## 怎麼玩
 - 用手指（或滑鼠按住）在猛男的**腹肌區**左右摩擦，或連續點擊。
 - 每嚕一下：腹肌 Q 彈晃動、噴出雪花／愛心／閃光、連擊數字、隨機聖誕台詞、俏皮音效。
@@ -24,7 +51,8 @@ xmas-abs-game/
 ├─ config.js               ★ 想改的東西都在這：圖片檔名、腹肌區位置、升級門檻、台詞、稱號
 ├─ characters.js           內建 4 階段 SVG 猛男插畫
 ├─ game.js                 遊戲主程式（觸控、粒子特效、音效、挑戰、圖卡）
-├─ assets/                 放你自己的 stage1~4.png
+├─ assets/                 4 階段圖片 stage1~4.webp、背景音樂 bgm_lite.mp3
+├─ docs/screenshots/       README 用的遊戲畫面截圖
 ├─ 如何換成自己的圖.txt     3 步驟換圖教學
 ├─ README.md               就是這份
 └─ HANDOVER.md             進度交接
@@ -39,7 +67,7 @@ xmas-abs-game/
 - `challengeSeconds`：挑戰秒數（預設 30）
 - `stages[n].lines`：每個階段的台詞；`commonLines`、`missLines`、`comboShouts`
 - `titles`：挑戰稱號與分數門檻
-- `customZone`：你自己的圖的腹肌區位置（比例 0～1）
+- `customZones`：你自己的圖每個階段的腹肌區位置（比例 0～1）
 
 ## 小規則
 - 每秒最多算 20 下，避免亂刷。
@@ -47,5 +75,6 @@ xmas-abs-game/
 - 頁面已禁止雙擊縮放、反白文字、滑動時跟著捲動。
 - iPhone 實體靜音鍵打開時，網頁音效也會沒聲音，這是 iPhone 的限制。
 
-## 放上網路（選用）
-整個資料夾丟到 GitHub Pages 就能用網址分享，不需要改任何程式。
+## 放上網路
+這個 repository 已經開了 GitHub Pages，網址是 https://dorasql.github.io/xmas-abs-game/ 。
+改了檔案、推上 GitHub 之後，等 1～2 分鐘網址就會更新。
