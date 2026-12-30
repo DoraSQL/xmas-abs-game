@@ -54,8 +54,7 @@ xmas-abs-game/
 ├─ assets/                 4 階段圖片 stage1~4.webp、背景音樂 bgm_lite.mp3
 ├─ docs/screenshots/       README 用的遊戲畫面截圖
 ├─ 如何換成自己的圖.txt     3 步驟換圖教學
-├─ README.md               就是這份
-└─ HANDOVER.md             進度交接
+└─ README.md               就是這份
 ```
 
 ## 換成自己的圖
