@@ -78,3 +78,6 @@ xmas-abs-game/
 ## 放上網路
 這個 repository 已經開了 GitHub Pages，網址是 https://dorasql.github.io/xmas-abs-game/ 。
 改了檔案、推上 GitHub 之後，等 1～2 分鐘網址就會更新。
+
+😺 如果覺得這個專案還不錯，歡迎幫我點一顆 ⭐ Star！  
+😺 If you find this project helpful, feel free to leave a ⭐ Star!
